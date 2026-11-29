@@ -147,7 +147,7 @@ This essay does not propose to answer that question yet. It proposes only to sho
 
 ## XII. One Saved, One Lost?
 
-The thought experiment has to be stated with exactness, because it is easy to misstate it into something the essay explicitly refuses to claim. The question is never whether a particular person is in Hell. No essay, no philosophy, and no geometry has any authority to make that determination about any individual, living or dead, and this one will not attempt it.
+The thought experiment requires strict delimitation so that it is not attributed a conclusion beyond its scope. It does not seek to establish the ultimate fate of any particular person. Such a judgment exceeds what a philosophical essay can claim and cannot be derived from a geometric construction. The argument is confined to examining a conceptual possibility, without turning it into a judgment about individuals, living or dead.
 
 The question, stated correctly, is conditional and structural: if one spouse were finally separated from God while the other entered eternal communion with him -- a possibility that Catholic teaching does not permit us to assign to any particular person -- what would that mean for the reality and ultimate significance of the communion their marriage, in history, actually created? The conditional form is not a rhetorical softening. It is the only responsible form in which the question can be asked without trespassing on a judgment that belongs to God alone. Held in that form, the question becomes genuinely productive: it forces the essay to ask what a temporal communion is, ontologically, independent of how its story turns out.
 

@@ -12,7 +12,7 @@ doi: "10.5281/zenodo.24734373"
 record_url: "https://zenodo.org/doi/10.5281/zenodo.24734373"
 pdf_url: "https://zenodo.org/doi/10.5281/zenodo.24734373/files/the-third-evening.pdf"
 cover: /assets/covers/the-third-evening-en.png
-translation_url: ""
+translation_url: "https://oscargaitan.org/philosophy-of-time/philosophical-anthropology/philosophical-theology/2026/12/01/la-tercera-velada-es.html"
 
 shelf: gt-h
 ---

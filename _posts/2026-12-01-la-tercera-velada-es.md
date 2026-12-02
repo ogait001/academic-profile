@@ -220,7 +220,9 @@ Un conjunto de preguntas, pues, ofrecidas como exámenes y no como pruebas —pu
 
 ¿Persigo este bien porque es digno, o porque alcanzarlo me hará por fin sentirme digno? ¿Permanezco donde estoy por verdadera aceptación o por temor a lo que una responsabilidad pueda exigirme? ¿Seguiría teniendo sentido mi obra si nadie llegara jamás a reconocerla? ¿Estoy sacrificando una responsabilidad que de hecho tengo a una identidad que solo imagino? ¿Llamo humildad a algo porque no quiero afrontar la dificultad que supone actuar? Si la oportunidad para la que me he preparado nunca llega, ¿consideraré que he malgastado mi vida? Y, si así fuera, ¿para qué me estaba preparando en realidad? ¿Estoy tan seguro de lo que espero que no sabría reconocerlo si llegara de otro modo? ¿He consumido mis fuerzas en cosas que nunca me correspondió procurar, o he rehusado emprender aquello que sí me correspondía?
 
-Y una última, que devuelve el ensayo a la pregunta en que comenzó, la frontera entre la aceptación humilde y el enterramiento de un don: Cuando digo que he aceptado el lugar que se me dio, ¿he aceptado todo lo que se me dio o solo la parte que no me exige cambiar?
+Y una última, que devuelve el ensayo a la pregunta en que comenzó, la frontera entre la aceptación humilde y el entierro de un don:  
+
+**Cuando digo que he aceptado el lugar que se me dio, ¿he aceptado todo lo que se me dio o solo la parte que no me exige cambiar?**  
 
 No conozco la respuesta del lector, ni conozco del todo la mía; en eso consiste precisamente la diferencia entre un examen y una prueba. Lo que sí conozco es la figura de esas dos vidas a las que apuntan las preguntas, porque he descrito ambas y me he reconocido en ambas. Dos hombres se preparan. Ambos trabajan. Ninguno sabe qué traerá el mañana, ni si alguien llamará jamás a la puerta. Pero uno de ellos está ausente de la velada que vive, y el otro está despierto en ella. Y estar despierto, acaso, no sea más que esto: dejar que lo que aún no ha sucedido suceda por primera vez, sin haberlo vivido de antemano en la imaginación, sin haber enterrado lo recibido y sin saber qué vendrá.
 

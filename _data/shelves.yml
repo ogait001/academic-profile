@@ -91,8 +91,8 @@ aisles:
 
   - id: gt-i
     code: "GT–I"
-    name_en: "Displacement and the Algorithmic Age"
-    name_es: "El Desplazamiento y la Era Algorítmica"
+    name_en: "Temporal Displacement and the Algorithmic Age"
+    name_es: "El Desplazamiento Temporal y la Era Algorítmica"
     shelves:
       - id: gt-i1
         name_en: "The Serpent Architecture"
@@ -100,6 +100,9 @@ aisles:
       - id: gt-i2
         name_en: "Displacement"
         name_es: "Desplazamiento"
+      - id: gt-i3
+        name_en: "The Three Offices of the Future"
+        name_es: "Los Tres Oficios del Futuro"
 
   - id: gt-j
     code: "GT–J"
@@ -127,4 +130,8 @@ series:
   the-serpent-architecture:
     name_en: "The Serpent Architecture"
     name_es: "La Arquitectura de la Serpiente"
-    total: 4  
+    total: 4
+  the-three-offices-of-the-future:
+    name_en: "The Three Offices of the Future"
+    name_es: "Los Tres Oficios del Futuro"
+    total: 3

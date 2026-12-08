@@ -12,7 +12,7 @@ doi: "10.5281/zenodo.24979219"
 record_url: "https://zenodo.org/doi/10.5281/zenodo.24979219"
 pdf_url: "https://zenodo.org/doi/10.5281/zenodo.24979219/files/in-vacuum-laboravi.pdf"
 cover: /assets/covers/in-vacuum-laboravi-en.png
-translation_url: ""
+translation_url: "https://oscargaitan.org/philosophy-of-time/philosophical-anthropology/philosophical-theology/2026/12/08/in-vacuum-laboravi-es.html"
 
 shelf: gt-i3
 series: The Three Offices of the Future

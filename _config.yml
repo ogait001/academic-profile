@@ -31,3 +31,5 @@ plugins:
   - jekyll-seo-tag
   - jekyll-redirect-from
   
+exclude:
+  - "assets/covers-originals"

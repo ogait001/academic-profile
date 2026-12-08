@@ -15,6 +15,8 @@ cover: /assets/covers/the-third-evening-en.png
 translation_url: "https://oscargaitan.org/philosophy-of-time/philosophical-anthropology/philosophical-theology/2026/12/01/la-tercera-velada-es.html"
 
 shelf: gt-i3
+series: The Three Offices of the Future
+series_order: 1
 ---
 
 <br><br>

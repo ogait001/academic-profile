@@ -38,7 +38,7 @@ series_order: 2
 - [II. In Vacuum Laboravi](#ii-in-vacuum-laboravi)
 - [III. El veredicto que el futuro no puede dictar](#iii-el-veredicto-que-el-futuro-no-puede-dictar)
 - [IV. ¿Para qué me estaba preparando en realidad?](#iv-para-qué-me-estaba-preparando-en-realidad)
-- [V. Los años que quedan](#v-los-anos-que-quedan)
+- [V. Los años que quedan](#v-los-años-que-quedan)
 - [VI. Iudicium Meum cum Domino](#vi-iudicium-meum-cum-domino)
 - [Referencias](#referencias)
 

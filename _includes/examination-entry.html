@@ -1,0 +1,28 @@
+{% assign ex_item = include.entry %}
+{% assign ex_lang = include.locale %}
+{% assign ex_src = site.data.examinations.sources | where: "id", ex_item.source | first %}
+{% assign ex_src_title = ex_src[ex_lang] %}
+{% assign ex_url_key = "url_" | append: ex_lang %}
+{% assign ex_url = ex_src[ex_url_key] %}
+{% if ex_url == nil or ex_url == empty %}
+  {% assign ex_posts = site.posts | where: "lang", ex_lang %}
+  {% assign ex_slug = ex_src_title | slugify %}
+  {% for ex_post in ex_posts %}
+    {% assign ex_post_slug = ex_post.title | slugify %}
+    {% if ex_slug == ex_post_slug %}
+      {% assign ex_url = ex_post.url %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+<div class="ex-entry" id="{{ include.prefix }}{{ ex_item.id | escape }}">
+  <p class="ex-question">{{ ex_item[ex_lang] | escape }}</p>
+  <p class="ex-source">
+    {% if ex_url and ex_url != empty %}
+      <a href="{{ ex_url | relative_url }}"><cite>{{ ex_src_title | escape }}</cite></a>
+    {% else %}
+      <cite>{{ ex_src_title | escape }}</cite>
+    {% endif %}
+    <span> · §{{ ex_item.section | default: ex_src.section | escape }}</span>
+  </p>
+</div>

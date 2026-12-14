@@ -1,0 +1,55 @@
+/* Gaitan Topology — examinations only. Uses the existing walnut/gold palette. */
+body:has(.gt-examinations) {
+  background: radial-gradient(ellipse at 27% 8%, rgba(80,35,10,.52), transparent 68%), linear-gradient(170deg,#1e0c04,#2a1108 22%,#1a0a03 53%,#241008 76%,#160802) !important;
+  color:#e8d4a8;
+}
+body:has(.gt-examinations) .site-header,
+body:has(.gt-examinations) .site-footer { background:#120701 !important; color:#cdb27d !important; border-color:rgba(120,72,32,.72) !important; }
+body:has(.gt-examinations) .site-header a,
+body:has(.gt-examinations) .site-footer a { color:#d8b56e !important; }
+body:has(.gt-examinations) .page-content { max-width:none !important; width:100%; padding:0; background:transparent !important; }
+body:has(.gt-examinations) .page-content > .wrapper { box-sizing:border-box; width:100%; max-width:1000px !important; margin:0 auto; padding:0; background:transparent !important; }
+body:has(.gt-examinations) .back-to-top { background:#2a1108 !important; color:#e8d4a8 !important; border:1px solid #9d713c; }
+.gt-examinations {
+  --ex-ink:#e8d4a8; --ex-soft:#cfb88d; --ex-gold:#d8b56e; --ex-line:rgba(145,91,42,.56);
+  box-sizing:border-box; width:100%; max-width:900px; margin:28px auto 48px; padding:32px clamp(20px,5vw,54px) 38px;
+  border:1px solid var(--ex-line); background:linear-gradient(165deg,rgba(18,7,1,.34),rgba(18,7,1,.12));
+  color:var(--ex-ink); font-family:'EB Garamond',Garamond,Georgia,serif; font-size:1.13rem; line-height:1.65;
+}
+.gt-examinations *, .gt-examinations *::before, .gt-examinations *::after { box-sizing:border-box; }
+.gt-examinations [hidden] { display:none !important; }
+.gt-examinations .ex-ornament { text-align:center; letter-spacing:.4em; color:#bd9355; margin:0 0 22px; }
+.gt-examinations .ex-head { margin:0 0 22px; padding-bottom:22px; border-bottom:1px solid var(--ex-line); }
+.gt-examinations .ex-language { font-size:.86rem; text-align:right; color:var(--ex-gold); margin:0 0 .65rem; }
+.gt-examinations .ex-language span { color:var(--ex-ink); font-weight:600; }
+.gt-examinations .ex-eyebrow { font-family:inherit; font-size:.76rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ex-gold); margin:0 0 .4rem; }
+.gt-examinations h1 { color:var(--ex-ink) !important; font:500 clamp(2.15rem,5vw,3rem)/1.12 'EB Garamond',Garamond,Georgia,serif; margin:0 0 1rem; }
+.gt-examinations .ex-intro { color:var(--ex-soft); margin:0 0 .8rem; max-width:690px; }
+.gt-examinations .ex-method { color:var(--ex-ink); font-style:italic; border-left:1px solid #a7783b; padding-left:1rem; margin:1rem 0 0; max-width:660px; }
+.gt-examinations a { color:var(--ex-gold) !important; text-decoration-color:rgba(216,181,110,.5); text-underline-offset:.2em; }
+.gt-examinations a:hover { color:#fff0c5 !important; }
+.gt-examinations a:focus-visible,.gt-examinations button:focus-visible { outline:2px solid #d8b56e; outline-offset:4px; }
+.gt-examinations .ex-views { display:flex; flex-wrap:wrap; gap:.6rem; margin:0 0 18px; }
+.gt-examinations .ex-views button { font:inherit; font-size:.91rem; border-radius:999px; padding:.25rem .85rem; border:1px solid var(--ex-line); background:rgba(18,7,1,.48); color:var(--ex-soft); cursor:pointer; }
+.gt-examinations .ex-views button[aria-pressed='true'] { border-color:#a87b3f; background:#573317; color:#fff0c5; }
+.gt-examinations .ex-index { padding:12px 0 18px; border-bottom:1px solid var(--ex-line); }
+.gt-examinations .ex-index ul { display:grid; grid-template-columns:1fr 1fr; gap:9px 20px; list-style:none; padding:0; margin:0; }
+.gt-examinations .ex-index li { margin:0; padding:0; font-size:.98rem; line-height:1.5; }
+.gt-examinations .ex-index a { display:flex; gap:.5rem; align-items:baseline; text-decoration:none; }
+.gt-examinations .ex-index a:hover { text-decoration:underline; }
+.gt-examinations .ex-index a span { min-width:1.65rem; color:var(--ex-gold); font-variant-numeric:tabular-nums; }
+.gt-examinations .ex-section { margin:38px 0 0; scroll-margin-top:90px; }
+.gt-examinations h2 { font:500 1.5rem/1.28 'EB Garamond',Garamond,Georgia,serif; color:var(--ex-ink) !important; border-bottom:1px solid var(--ex-line); padding:0 0 .65rem; margin:0; }
+.gt-examinations .ex-roman { color:var(--ex-gold); margin-right:.2em; }
+.gt-examinations .ex-entry { padding:1.15rem 0; border-bottom:1px solid rgba(145,91,42,.27); scroll-margin-top:90px; }
+.gt-examinations .ex-entry:last-child { border-bottom:0; }
+.gt-examinations .ex-question { font-size:1.22rem; line-height:1.62; margin:0 0 .45rem; color:var(--ex-ink); }
+.gt-examinations .ex-source { font-size:.89rem; line-height:1.45; margin:0; color:var(--ex-soft); }
+.gt-examinations .ex-foot { margin:2.5rem 0 0; border-top:1px solid var(--ex-line); padding-top:1.2rem; text-align:center; color:var(--ex-soft); font-size:.85rem; }
+@media(max-width:640px){
+ .gt-examinations { margin:0 auto 24px; padding:26px 20px 32px; border-left:0; border-right:0; font-size:1.04rem; }
+ .gt-examinations .ex-index ul { grid-template-columns:1fr; gap:7px; }
+ .gt-examinations .ex-section { margin-top:28px; }
+ .gt-examinations h2 { font-size:1.35rem; }
+ .gt-examinations .ex-question { font-size:1.14rem; }
+}

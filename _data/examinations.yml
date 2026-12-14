@@ -1,0 +1,133 @@
+# One record per examination. EN and ES share the same permanent ID.
+# Source URLs are optional; the template looks for a post by its title and language.
+sources:
+- id: third-evening
+  en: The Third Evening
+  es: La tercera velada
+  section: XII
+  url_en: ''
+  url_es: ''
+- id: quid-enim-prodest-homini
+  en: Quid Enim Prodest Homini?
+  es: Quid Enim Prodest Homini?
+  section: X
+  url_en: ''
+  url_es: ''
+entries:
+- id: ex-001
+  subject: desire
+  order: 10
+  source: third-evening
+  source_order: 1
+  en: Am I pursuing this good because it is worthy, or because attaining it will finally make me feel worthy?
+  es: ¿Persigo este bien porque es digno, o porque alcanzarlo me hará por fin sentirme digno?
+- id: ex-002
+  subject: responsibility
+  order: 10
+  source: third-evening
+  source_order: 2
+  en: Am I remaining where I am out of genuine acceptance, or out of fear of what a responsibility would ask of me?
+  es: ¿Permanezco donde estoy por aceptación genuina, o por miedo de lo que una responsabilidad me pediría?
+- id: ex-003
+  subject: work
+  order: 10
+  source: third-evening
+  source_order: 3
+  en: Would the work still have meaning if no one ever recognized it?
+  es: ¿Tendría la obra sentido todavía si nadie la reconociera jamás?
+- id: ex-004
+  subject: responsibility
+  order: 40
+  source: third-evening
+  source_order: 4
+  en: Am I sacrificing a responsibility I actually have to an identity I only imagine?
+  es: ¿Estoy sacrificando una responsabilidad que de hecho tengo a una identidad que solo imagino?
+- id: ex-005
+  subject: responsibility
+  order: 20
+  source: third-evening
+  source_order: 5
+  en: Am I calling something humility because I do not wish to undertake its difficulty?
+  es: ¿Llamo humildad a algo porque no quiero emprender su dificultad?
+- id: ex-006
+  subject: time
+  order: 20
+  source: third-evening
+  source_order: 6
+  en: If the opportunity I have prepared for never comes, will I count my life wasted — and if so, what was I really preparing
+    for?
+  es: Si la oportunidad para la que me he preparado nunca llega, ¿contaré mi vida como malgastada —y si lo hiciera, para qué
+    me estaba preparando en realidad?
+- id: ex-007
+  subject: time
+  order: 10
+  source: third-evening
+  source_order: 7
+  en: Am I so certain of what I am waiting for that I would fail to recognize it if it came in another form?
+  es: ¿Estoy tan seguro de lo que espero que no lo reconocería si llegara en otra forma?
+- id: ex-008
+  subject: responsibility
+  order: 30
+  source: third-evening
+  source_order: 8
+  en: Have I spent myself on things that were never mine to pursue, or refused the things that were mine to undertake?
+  es: ¿Me he gastado en cosas que nunca fueron mías a perseguir, o he rehusado las cosas que eran mías a emprender?
+- id: ex-009
+  subject: reception
+  order: 20
+  source: third-evening
+  source_order: 9
+  en: When I say I have accepted the place that was given to me, have I accepted everything that was given — or only the part
+    of it that does not require me to change?
+  es: Cuando digo que he aceptado el lugar que se me dio, ¿he aceptado todo lo que se me dio —o solo la parte que no me exige
+    cambiar?
+- id: ex-010
+  subject: desire
+  order: 20
+  source: quid-enim-prodest-homini
+  source_order: 1
+  en: If I obtained everything I ever wanted, would that establish that I had wanted what I ought to have wanted?
+  es: Si obtuviera todo cuanto siempre he querido, ¿bastaría eso para demostrar que he querido lo que debía querer?
+- id: ex-011
+  subject: work
+  order: 30
+  source: quid-enim-prodest-homini
+  source_order: 2
+  en: While I was occupied with what I wanted to make of my life, what was becoming of me?
+  es: Mientras me ocupaba de lo que quería hacer de mi vida, ¿qué clase de persona estaba llegando a ser?
+- id: ex-012
+  subject: work
+  order: 20
+  source: quid-enim-prodest-homini
+  source_order: 3
+  en: Am I treating the success of what I made as the fulfilment of the one who made it?
+  es: ¿Confundo el éxito de mi obra con mi propia plenitud?
+- id: ex-013
+  subject: other
+  order: 10
+  source: quid-enim-prodest-homini
+  source_order: 4
+  en: Who paid for it, and have those who bore its cost been consulted, or only told that it was worth it?
+  es: ¿Quién pagó el precio de ese éxito? ¿He escuchado a quienes tuvieron que soportarlo o me he limitado a decirles que
+    valía la pena?
+- id: ex-014
+  subject: reception
+  order: 10
+  source: quid-enim-prodest-homini
+  source_order: 5
+  en: Is there anything I would not exchange for the whole of it — and have I already exchanged it without noticing?
+  es: ¿Hay algo que no entregaría a cambio de todo ello? ¿Lo he entregado ya sin advertirlo?
+- id: ex-015
+  subject: time
+  order: 30
+  source: quid-enim-prodest-homini
+  source_order: 6
+  en: Am I taking my disappointment for my virtue, or my success for my vindication?
+  es: ¿Tomo mi decepción por una virtud o mi éxito por una justificación?
+- id: ex-016
+  subject: reception
+  order: 30
+  source: quid-enim-prodest-homini
+  source_order: 7
+  en: Am I preparing to receive what I want, or what I am given?
+  es: ¿Me preparo para recibir lo que quiero o lo que se me da?

@@ -1,0 +1,63 @@
+<link rel="stylesheet" href="{{ '/assets/css/examinations.css' | relative_url }}">
+{% assign locale = page.lang | default: 'en' %}
+{% assign exam_entries = site.data.examinations.entries %}
+{% assign exam_subjects = site.data.examination-subjects %}
+<article class="gt-examinations" lang="{{ locale | escape }}">
+  <div class="ex-ornament" aria-hidden="true">❧ &nbsp; ✦ &nbsp; ❧</div>
+  <header class="ex-head">
+    <nav class="ex-language" aria-label="{% if locale == 'es' %}Idioma{% else %}Language{% endif %}">
+      {% if locale == 'es' %}<a href="{{ '/examinations/' | relative_url }}" lang="en" hreflang="en">EN</a> · <span aria-current="page">ES</span>
+      {% else %}<span aria-current="page">EN</span> · <a href="{{ '/examenes/' | relative_url }}" lang="es" hreflang="es">ES</a>{% endif %}
+    </nav>
+    {% if locale == 'es' %}
+      <p class="ex-eyebrow">Topología Gaitan · Oscar Gaitan</p>
+      <h1>Exámenes</h1>
+      <p class="ex-intro">Estos exámenes nacen de las investigaciones filosóficas de la Topología Gaitan. Se reúnen aquí por temas, con referencia a los ensayos en los que aparecieron por primera vez.</p>
+      <p class="ex-method">Son exámenes, no pruebas. Una prueba conduce a un veredicto. Un examen, realizado con honradez, puede permitir discernir una orientación.</p>
+    {% else %}
+      <p class="ex-eyebrow">Gaitan Topology · Oscar Gaitan</p>
+      <h1>Examinations</h1>
+      <p class="ex-intro">These examinations arise from the philosophical investigations of the Gaitan Topology. They are gathered here according to their subject, with reference to the essays in which they first appeared.</p>
+      <p class="ex-method">They are examinations and not tests. A test yields a verdict. An examination, undertaken with honesty, may disclose an orientation.</p>
+    {% endif %}
+  </header>
+  <div class="ex-views" role="group" aria-label="{% if locale == 'es' %}Orden de lectura{% else %}Reading order{% endif %}" hidden>
+    <button type="button" data-ex-view="subject" aria-pressed="true" aria-controls="ex-by-subject">{% if locale == 'es' %}Por tema{% else %}By subject{% endif %}</button>
+    <button type="button" data-ex-view="essay" aria-pressed="false" aria-controls="ex-by-essay">{% if locale == 'es' %}Por ensayo{% else %}By essay{% endif %}</button>
+  </div>
+  <div id="ex-by-subject">
+    <nav class="ex-index" aria-label="{% if locale == 'es' %}Temas{% else %}Subjects{% endif %}">
+      <ul>
+        {% for subject in exam_subjects %}
+          {% assign items = exam_entries | where: "subject", subject.id %}
+          {% if items.size > 0 %}<li><a href="#subject-{{ subject.id | escape }}"><span>{{ subject.roman }}</span> {{ subject[locale] | escape }}</a></li>{% endif %}
+        {% endfor %}
+      </ul>
+    </nav>
+    {% for subject in exam_subjects %}
+      {% assign items = exam_entries | where: "subject", subject.id | sort: "order" %}
+      {% if items.size > 0 %}
+        <section class="ex-section" id="subject-{{ subject.id | escape }}">
+          <h2><span class="ex-roman">{{ subject.roman }}.</span> {{ subject[locale] | escape }}</h2>
+          {% for entry in items %}{% include examination-entry.html entry=entry locale=locale prefix="" %}{% endfor %}
+        </section>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <div id="ex-by-essay" hidden>
+    {% for exam_source in site.data.examinations.sources %}
+      {% assign items = exam_entries | where: "source", exam_source.id | sort: "source_order" %}
+      {% if items.size > 0 %}
+        <section class="ex-section" id="essay-{{ exam_source.id | escape }}">
+          <h2>{{ exam_source[locale] | escape }}</h2>
+          {% for entry in items %}{% include examination-entry.html entry=entry locale=locale prefix="essay-" %}{% endfor %}
+        </section>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <footer class="ex-foot">
+    <span>{{ exam_entries.size }} {% if locale == 'es' %}exámenes{% else %}examinations{% endif %}</span>
+    <span aria-hidden="true"> · </span><a href="{{ '/' | relative_url }}">oscargaitan.org</a>
+  </footer>
+</article>
+<script defer src="{{ '/assets/js/examinations.js' | relative_url }}"></script>

@@ -1,0 +1,37 @@
+# Empty subjects are not displayed. Keep IDs stable.
+- id: desire
+  roman: I
+  en: Desire and the Good
+  es: El deseo y el bien
+- id: responsibility
+  roman: II
+  en: Responsibility and the Place That Is Given
+  es: La responsabilidad y el lugar que es dado
+- id: time
+  roman: III
+  en: Time and Expectation
+  es: El tiempo y la espera
+- id: work
+  roman: IV
+  en: Work and the Becoming of the Person
+  es: La obra y el devenir de la persona
+- id: other
+  roman: V
+  en: The Self and the Other
+  es: El yo y el prójimo
+- id: reception
+  roman: VI
+  en: Reception and the Ultimate End
+  es: La recepción y el fin último
+- id: interiority
+  roman: VII
+  en: Self-Knowledge and Interiority
+  es: El conocimiento de sí y la interioridad
+- id: will
+  roman: VIII
+  en: Freedom and the Will
+  es: La libertad y la voluntad
+- id: faith
+  roman: IX
+  en: Faith, Mercy and Repentance
+  es: La fe, la misericordia y el arrepentimiento

@@ -36,7 +36,7 @@ series_order: 3
 - [IV. La vida buena según Aristóteles](#iv-la-vida-buena-segun-aristóteles)
 - [V. La obra y quien la hace](#v-la-obra-y-quien-la-hace)
 - [VI. El versículo](#vi-el-versículo)
-- [VII. ¿Qué dará el hombre a cambio?](#vii-que-dará-el-hombre-a-cambio)
+- [VII. ¿Qué dará el hombre a cambio?](#vii-qué-dará-el-hombre-a-cambio)
 - [VIII. El peligro de haber triunfado](#viii-el-peligro-de-haber-triunfado)
 - [IX. El don que no es un logro](#ix-el-don-que-no-es-un-logro)
 - [X. El examen](#x-el-examen)

@@ -8,9 +8,9 @@ author: Oscar Gaitan
 lang: en
 categories: [philosophical-anthropology, philosophy-of-time, philosophical-theology]
 excerpt: "The fulfilment of an ambition cannot by itself establish the goodness of the life lived in pursuing it or the rightness of the desire."
-doi: 10.5281/zenodo.25202683
-record_url: "https://zenodo.org/doi/10.5281/zenodo.25202683"
-pdf_url: "https://zenodo.org/doi/10.5281/zenodo.25202683/files/quid-enim-prodest-homini.pdf"
+doi: "10.5281/zenodo.25202683"
+record_url: "https://doi.org/10.5281/zenodo.25202683"
+pdf_url: "https://zenodo.org/records/25202683/files/quid-enim-prodest-homini.pdf"
 cover: /assets/covers/quid-enim-prodest-homini-en.png
 translation_url: "https://oscargaitan.org/philosophical-anthropology/philosophy-of-time/philosophical-theology/2026/12/14/quid-enim-prodest-homini-es.html"
 

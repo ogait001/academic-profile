@@ -17,6 +17,11 @@ translation_url: "https://oscargaitan.org/philosophy-of-religion/metaphysics/phi
 shelf: gt-b
 ---
 
+> **In Vigilia Nativitatis Domini**
+>
+> *“Non serviam” lo dijo quien lo había recibido todo.*         
+> *La condición de siervo la tomó quien nada debía a criatura alguna*    
+
 <br><br>
 
 > *La mente es su propio lugar y en sí misma*  

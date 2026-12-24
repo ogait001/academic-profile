@@ -12,10 +12,15 @@ doi: 10.5281/zenodo.25612262
 record_url: https://zenodo.org/doi/10.5281/zenodo.25612262
 pdf_url: "https://zenodo.org/doi/10.5281/zenodo.25612262/files/non-serviam.pdf"
 cover: /assets/covers/non-serviam-en.png
-translation_url: ""
+translation_url: "https://oscargaitan.org/philosophy-of-religion/metaphysics/philosophical-theology/2026/12/24/non-serviam-es.html"
 
 shelf: gt-b
 ---
+
+> **In Vigilia Nativitatis Domini**
+>
+> *“Non serviam” was spoken by the one who had received everything.*    
+> *The condition of a servant was assumed by the one who owed nothing to any creature.*    
 
 <br><br>
 

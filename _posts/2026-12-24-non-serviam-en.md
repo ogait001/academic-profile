@@ -42,6 +42,21 @@ shelf: gt-b
 
 <br>
 
+<figure style="text-align: center; margin: 2rem 0;">
+  <a href="/assets/images/lucifer-dargent.jpg"
+     target="_blank" rel="noopener">
+    <img src="/assets/images/lucifer-dargent.jpg"
+         alt="Dante and Virgil before Lucifer, imprisoned in the ice."
+         width="320"
+         style="max-width: 100%; height: auto;">
+  </a>
+  <figcaption style="margin-top: 0.6rem; font-size: 0.9em;">
+    Yan’ Dargent, <em>Inferno</em>, Canto XXXIV (1879).
+  </figcaption>
+</figure>
+
+<br>
+
 ## Contents
 
 - [Note on Sources and Method](#note-on-sources-and-method)

@@ -42,6 +42,21 @@ shelf: gt-b
 
 <br>
 
+<figure style="text-align: center; margin: 2rem 0;">
+  <a href="/assets/images/lucifer-dargent.jpg"
+     target="_blank" rel="noopener">
+    <img src="/assets/images/lucifer-dargent.jpg"
+         alt="Dante y Virgilio ante Lucifer, atrapado en el hielo."
+         width="320"
+         style="max-width: 100%; height: auto;">
+  </a>
+  <figcaption style="margin-top: 0.6rem; font-size: 0.9em;">
+    Yan’ Dargent, <em>Infierno</em>, canto XXXIV (1879).
+  </figcaption>
+</figure>
+
+<br>
+
 ## Indice
 
 - [Nota sobre las fuentes y el método](#nota-sobre-las-fuentes-y-el-método)

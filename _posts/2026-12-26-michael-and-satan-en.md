@@ -12,7 +12,7 @@ doi: 10.5281/zenodo.25664827
 record_url: https://zenodo.org/doi/10.5281/zenodo.25664827
 pdf_url: "https://zenodo.org/doi/10.5281/zenodo.25664827/files/michael-and-satan.pdf"
 cover: /assets/covers/michael-and-satan-en.png
-translation_url: ""
+translation_url: "https://oscargaitan.org/philosophy-of-religion/metaphysics/philosophical-theology/2026/12/26/miguel-y-satanas-es.html"
 
 shelf: gt-b
 

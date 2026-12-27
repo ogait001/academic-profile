@@ -89,6 +89,8 @@ entries:
   en: If I obtained everything I ever wanted, would that establish that I had wanted what I ought to have wanted?
   es: Si obtuviera todo cuanto siempre he querido, ¿bastaría eso para demostrar que he querido lo que debía querer?
 - id: ex-011
+  section: V, X
+  multiple_sections: true
   subject: work
   order: 30
   source: quid-enim-prodest-homini
@@ -131,3 +133,25 @@ entries:
   source_order: 7
   en: Am I preparing to receive what I want, or what I am given?
   es: ¿Me preparo para recibir lo que quiero o lo que se me da?
+- id: ex-017
+  subject: time
+  order: 25
+  source: quid-enim-prodest-homini
+  source_order: 9
+  section: VIII
+  note:
+    en: Based on this section
+    es: A partir de esta sección
+  en: Having attained what I was waiting for, have I simply found something else to wait for before I begin to live?
+  es: Una vez alcanzado lo que esperaba, ¿he encontrado simplemente otra cosa que esperar antes de empezar a vivir?
+- id: ex-018
+  subject: reception
+  order: 5
+  source: quid-enim-prodest-homini
+  source_order: 8
+  section: IV
+  note:
+    en: Adapted to the present tense
+    es: Adaptación al presente
+  en: Toward what is my life ultimately ordered?
+  es: ¿Hacia qué está ordenada, en última instancia, mi vida?

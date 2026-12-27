@@ -23,6 +23,7 @@
     {% else %}
       <cite>{{ ex_src_title | escape }}</cite>
     {% endif %}
-    <span> · §{{ ex_item.section | default: ex_src.section | escape }}</span>
+    <span> · §{% if ex_item.multiple_sections %}§{% endif %}{{ ex_item.section | default: ex_src.section | escape }}</span>
+    {% if ex_item.note %}<span> · {{ ex_item.note[ex_lang] | escape }}</span>{% endif %}
   </p>
 </div>

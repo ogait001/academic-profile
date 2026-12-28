@@ -175,7 +175,7 @@ Era mi ser mismo, Miguel. Te lo concedo sin reservas.
 
 No había un sujeto subyacente, ni transición alguna, ni un Lucifer a la espera de existir. Dios fue causa de todo cuanto soy.
 
-Pero debo corregir algo de mi respuesta anterior. Te permití hablar de una dependencia que había cesado. Bien mirado, no tengo por qué concederte tanto.
+Pero debo corregir algo de mi respuesta anterior. Te permití hablar de una dependencia que había cesado. Ahora que lo considero mejor, no tengo por qué ceder ese terreno.  
 
 Mi dependencia respecto de Él en cuanto a mi origen nunca dejará de ser verdadera. Lo que niego es haber dependido jamás de Él para conservarme en el ser.
 

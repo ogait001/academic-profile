@@ -13,6 +13,18 @@ sources:
   section: X
   url_en: ''
   url_es: ''
+- id: non-serviam
+  en: Non Serviam
+  es: Non Serviam
+  section: IV
+  url_en: /philosophy-of-religion/metaphysics/philosophical-theology/2026/12/24/non-serviam-en.html
+  url_es: /philosophy-of-religion/metaphysics/philosophical-theology/2026/12/24/non-serviam-es.html
+- id: michael-and-satan
+  en: Michael and Satan
+  es: Miguel y Satanás
+  section: Personal Note
+  url_en: /philosophy-of-religion/metaphysics/philosophical-theology/2026/12/26/michael-and-satan-en.html
+  url_es: /philosophy-of-religion/metaphysics/philosophical-theology/2026/12/26/miguel-y-satanas-es.html
 entries:
 - id: ex-001
   subject: desire
@@ -155,3 +167,54 @@ entries:
     es: Adaptación al presente
   en: Toward what is my life ultimately ordered?
   es: ¿Hacia qué está ordenada, en última instancia, mi vida?
+- id: ex-019
+  subject: other
+  order: 20
+  source: non-serviam
+  source_order: 2
+  section: V, XIV
+  multiple_sections: true
+  note:
+    en: Based on these sections
+    es: A partir de estas secciones
+  en: Have I ever resented someone for giving me a good I would have preferred to owe to myself alone?
+  es: ¿He guardado alguna vez rencor a alguien por haberme dado un bien que habría preferido deberme solo a mí mismo?
+- id: ex-020
+  subject: reception
+  order: 6
+  source: non-serviam
+  source_order: 1
+  section: IV, XIII
+  multiple_sections: true
+  related: michael-and-satan
+  note:
+    en: Adapted
+    es: Adaptación
+  en: When I do what God commands, do I obey Him, or do I obey myself whenever I happen to agree with Him?
+  es: Cuando hago lo que Dios manda, ¿lo obedezco a Él o me obedezco a mí mismo cuando coincido con Él?
+- id: ex-021
+  subject: responsibility
+  order: 25
+  source: michael-and-satan
+  source_order: 1
+  locator:
+    en: Personal Note
+    es: Nota personal
+  note:
+    en: Adapted
+    es: Adaptación
+  en: Have I overlooked what I have been given because I was looking for a different talent?
+  es: ¿He pasado por alto lo que se me ha dado porque buscaba un talento distinto?
+- id: ex-022
+  subject: reception
+  order: 7
+  source: non-serviam
+  source_order: 3
+  section: IV, XIII
+  multiple_sections: true
+  related: michael-and-satan
+  note:
+    en: Based on these sections
+    es: A partir de estas secciones
+  en: Do I acknowledge God as the source of my being while reserving to myself the authority to determine what I owe Him?
+  es: ¿Reconozco a Dios como fuente de mi ser mientras me reservo la autoridad de decidir qué le debo?

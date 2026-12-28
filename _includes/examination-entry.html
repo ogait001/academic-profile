@@ -23,7 +23,19 @@
     {% else %}
       <cite>{{ ex_src_title | escape }}</cite>
     {% endif %}
+    {% if ex_item.locator %}
+      <span> · {{ ex_item.locator[ex_lang] | escape }}</span>
+    {% else %}
     <span> · §{% if ex_item.multiple_sections %}§{% endif %}{{ ex_item.section | default: ex_src.section | escape }}</span>
+    {% endif %}
     {% if ex_item.note %}<span> · {{ ex_item.note[ex_lang] | escape }}</span>{% endif %}
+    {% if ex_item.related %}
+      {% assign ex_related = site.data.examinations.sources | where: "id", ex_item.related | first %}
+      {% if ex_related %}
+        <span> · {% if ex_lang == 'es' %}Véase también{% else %}See also{% endif %}
+          <a href="{{ ex_related[ex_url_key] | relative_url }}"><cite>{{ ex_related[ex_lang] | escape }}</cite></a>
+          ({% if ex_lang == 'es' %}diálogo final{% else %}closing exchange{% endif %})</span>
+      {% endif %}
+    {% endif %}
   </p>
 </div>

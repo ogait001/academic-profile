@@ -12,7 +12,7 @@ doi: 10.5281/zenodo.25734037
 record_url: https://zenodo.org/doi/10.5281/zenodo.25734037
 pdf_url: "https://zenodo.org/doi/10.5281/zenodo.25734037/files/when-i-do-what-god-commands.pdf"
 cover: /assets/covers/when-i-do-what-god-commands-en.png
-translation_url: ""
+translation_url: "https://oscargaitan.org/philosophical-theology/moral-psychology/christian-philosophy/2026/12/28/cuando-hago-lo-que-dios-manda-es.html"
 
 shelf: gt-g
 ---
@@ -420,7 +420,7 @@ By morning they were on the road, and the child was with him.
 
 When I do what God commands, do I obey Him, or do I obey myself whenever I happen to agree with Him? I know that He has not yet finished speaking, and that I have been asked to get up.
 
-<br>
+<br><br>
 
 ## References
 

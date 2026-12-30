@@ -12,7 +12,7 @@ doi: 10.5281/zenodo.25774778
 record_url: https://zenodo.org/doi/10.5281/zenodo.25774778
 pdf_url: "https://zenodo.org/doi/10.5281/zenodo.25774778/files/when-i-ask-to-be-forgiven.pdf"
 cover: /assets/covers/when-i-ask-to-be-forgiven-en.png
-translation_url: ""
+translation_url: "https://oscargaitan.org/philosophy-of-religion/philosophical-theology/ethics/2026/12/29/cuando-pido-perdon-es.html"
 
 shelf: gt-f3
 ---
@@ -24,6 +24,8 @@ shelf: gt-f3
 
 > *May one be pardon'd and retain the offence?*  
 > — William Shakespeare, *Hamlet*, Act III, Scene 3  
+
+> *In Memoria Sancti Thomae Becket, Episcopi et Martyris*  
 
 <br>
 
